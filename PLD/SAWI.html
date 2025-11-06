@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Sawi Segar | Tulip_Store</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <style>
+    /* ======= GLOBAL STYLE ======= */
+    :root {
+      --primary: #22c55e;
+      --dark: #14532d;
+      --light: #f6fef9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background: var(--light);
+      color: #222;
+      line-height: 1.6;
+    }
+
+    /* ======= HEADER ======= */
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+
+    /* ======= HERO ======= */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 30px;
+      padding: 40px 20px;
+      background: #fff;
+    }
+    .hero img {
+      width: 350px;
+      max-width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    .hero-content {
+      max-width: 450px;
+    }
+    .hero-content h2 {
+      color: var(--dark);
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+    .hero-content p {
+      margin-bottom: 20px;
+      color: #555;
+    }
+    .price {
+      font-size: 22px;
+      font-weight: bold;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+    .btn {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #16a34a;
+    }
+
+    /* ======= PRODUCT DETAILS ======= */
+    section {
+      max-width: 900px;
+      margin: 50px auto;
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      padding: 30px;
+    }
+    section h3 {
+      color: var(--dark);
+      margin-bottom: 10px;
+      border-left: 5px solid var(--primary);
+      padding-left: 10px;
+    }
+    section ul {
+      margin: 10px 0 20px 20px;
+    }
+
+    /* ======= FOOTER ======= */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: var(--primary);
+      color: #fff;
+      margin-top: 50px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 700px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+   <nav class="navbar" style="background-color: #e3f2fd;" data-bs-theme="light">
+  <!-- Navbar content -->
+</nav>
+   <nav class="navbar bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img src="1.jpg" alt="Logo" width="30" height="24" class="d-inline-block align-text-top">
+      Tulip Store
+    </a>
+  </div>
+</nav>
+  <header>
+    <h1>Sayur Kita</h1>
+    <p>Sayuran segar langsung dari kebun setiap hari</p>
+  </header>
+
+  <!-- HERO / PRODUK UTAMA -->
+  <section class="hero">
+    <img src="download.jpg" alt="Sawi Segar">
+    <div class="hero-content">
+      <h2>Sawi Putih Segar</h2>
+      <p>Sawi putih kaya vitamin A, C, dan K, serta serat tinggi untuk menjaga kesehatan tubuh. Dipanen langsung dari petani lokal — segar, higienis, dan bebas bahan kimia.</p>
+      <div class="price">Rp5.000 / kilo</div>
+      <button class="btn">Tambah ke Keranjang</button>
+    </div>
+  </section>
+  <section class="hero">
+    <img src="A.jpg" alt="Sawi Segar">
+    <div class="hero-content">
+      <h2>Sawi Hijau Segar</h2>
+      <p>Sawi hijau kaya vitamin A, C, dan K, serta serat tinggi untuk menjaga kesehatan tubuh. Dipanen langsung dari petani lokal — segar, higienis, dan bebas bahan kimia.</p>
+      <div class="price">Rp2.500 / iket</div>
+      <button class="btn">Tambah ke Keranjang</button>
+    </div>
+  </section>
+  
+  <!-- DETAIL PRODUK -->
+  <section>
+    <h3>Manfaat Sawi</h3>
+    <ul>
+      <li>Meningkatkan daya tahan tubuh</li>
+      <li>Menyehatkan mata dan kulit</li>
+      <li>Mengontrol kolesterol</li>
+      <li>Sumber antioksidan alami</li>
+    </ul>
+
+    <h3>Cara Penyimpanan</h3>
+    <p>Simpan sawi di kulkas suhu 5–10°C, dalam wadah tertutup atau plastik berlubang agar tetap segar hingga 5 hari.</p>
+
+    <h3>Tips Penyajian</h3>
+    <p>Cocok untuk tumisan, sup, mie ayam, atau bakso. Hindari memasak terlalu lama agar nutrisi tetap terjaga.</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 Toko Sawi Segar — Belanja Sayuran Sehat & Lokal 🌱
+  </footer>
+
+</body>
+</html>
